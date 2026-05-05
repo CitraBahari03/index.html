@@ -1,0 +1,91 @@
+<html>
+<head>
+<title>Aplikasi Perpustakaan</title>
+
+<style>
+body {
+    font-family: Arial;
+}
+
+.container {
+    width: 500px;
+    border: 2px solid black;
+    padding: 20px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    font-weight: bold;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2><b>APLIKASI PERPUSTAKAAN</b></h2>
+
+<form>
+
+<label>ID Anggota</label>
+<input type="text" name="id_anggota">
+
+<label>Nama Anggota</label>
+<input type="text" name="nama_anggota">
+
+<label>Cari Buku</label>
+<input type="text" name="cari_buku">
+
+<label>Judul Buku</label>
+<input type="text" name="judul_buku">
+
+<label>Status Buku</label>
+<select name="status">
+<option>Dipinjam</option>
+<option>Dikembalikan</option>
+</select>
+
+<label>Tanggal Pinjam</label>
+<input type="date" name="tgl_pinjam">
+
+<label>Tanggal Kembali</label>
+<input type="date" name="tgl_kembali">
+
+<label>Nama Pustakawan</label>
+<input type="text" name="pustakawan">
+
+<label>Aksi Buku</label>
+<select name="aksi">
+<option>Menambah Buku</option>
+<option>Memperbarui Buku</option>
+<option>Membuat Laporan Pengembalian</option>
+</select>
+
+<br>
+
+<button type="submit">Simpan</button>
+<button type="reset">Reset</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
